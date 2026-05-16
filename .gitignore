@@ -1,0 +1,6 @@
+c_client/build/
+__pycache__/
+*.pyc
+*.wav
+*.o
+*.exe
